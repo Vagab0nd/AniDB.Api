@@ -35,7 +35,10 @@ jobs:
     - name: Build
       run: dotnet build --no-restore
     - name: Test
-      run: dotnet test --no-build --verbosity normal -- TestRunParameters.Parameter\(name=\"Username\", value=\"${{ secrets.ANI_USERNAME }}\"\) -- TestRunParameters.Parameter\(name=\"Password\", value=\"${{ secrets.ANI_PASS }}\"\)  
+      env:
+        ANI_USERNAME: ${{ secrets.ANI_USERNAME }}
+        ANI_PASS: ${{ secrets.ANI_PASS }}
+      run: dotnet test --no-build --verbosity normal
     - name: NuGet login (OIDC → temp API key)
       if: startsWith(github.ref, 'refs/heads/release')
       uses: NuGet/login@v1
