@@ -15,8 +15,8 @@ namespace AniDb.Api.Http.Test
                 .Build();
 
             // Make secrets available to tests
-            TestSecrets.Username = config["TestRunParameters:Username"];
-            TestSecrets.Password = config["TestRunParameters:Password"];
+            TestSecrets.Username = Environment.GetEnvironmentVariable("ANI_USERNAME") ?? config["TestRunParameters:Username"];
+            TestSecrets.Password = Environment.GetEnvironmentVariable("ANI_PASS") ?? config["TestRunParameters:Password"];
         }
     }
 }

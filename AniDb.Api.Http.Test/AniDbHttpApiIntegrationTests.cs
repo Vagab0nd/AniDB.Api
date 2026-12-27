@@ -73,6 +73,12 @@ namespace AniDb.Api.Http.Test
         [TestMethod]
         public async Task GetUserHints_should_return_hints()
         {
+            if (string.IsNullOrWhiteSpace(TestSecrets.Username) ||
+                string.IsNullOrWhiteSpace(TestSecrets.Password))
+            {
+                Assert.Inconclusive("ANI_USERNAME and ANI_PASS must be configured to run this test.");
+            }
+
             //act
             Response<HintCollection> response = await this.target.GetUserHints(
                 TestSecrets.Username ?? TestContext.Properties["Username"]?.ToString() ?? throw new InvalidOperationException(),
