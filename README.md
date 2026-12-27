@@ -1,10 +1,10 @@
 <div align="center">
 
-![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Vagab0nd/AniDB.Api/build.yml)
-![NuGet Version](https://img.shields.io/nuget/v/AniDb.Api)
-![GitHub Repo stars](https://img.shields.io/github/stars/Vagab0nd/AniDB.Api?style=flat&color=yellow)
-![GitHub Issues or Pull Requests](https://img.shields.io/github/issues/Vagab0nd/AniDB.Api)
-![GitHub License](https://img.shields.io/github/license/Vagab0nd/AniDB.Api?color=blue)
+![GitHub Actions Workflow Status](https://github.com/Vagab0nd/AniDB.Api/actions/workflows/build.yml/badge.svg)
+![NuGet Version](https://badgen.net/nuget/v/AniDb.Api)
+![GitHub Repo stars](https://badgen.net/github/stars/Vagab0nd/AniDB.Api?color=yellow)
+![GitHub Issues or Pull Requests](https://badgen.net/github/open-issues/Vagab0nd/AniDB.Api)
+![GitHub License](https://badgen.net/github/license/Vagab0nd/AniDB.Api?color=blue)
 <!--
 ![GitHub contributors from allcontributors.org](https://img.shields.io/github/all-contributors/Vagab0nd/AniDB.Api)
 ![GitHub forks](https://img.shields.io/github/forks/Vagab0nd/AniDB.Api) 
